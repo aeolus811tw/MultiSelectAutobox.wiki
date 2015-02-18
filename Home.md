@@ -51,11 +51,11 @@ Welcome to the MultiSelectAutobox wiki!
 
 #Example:
 
-**to start a calendar with debug mode:
+**to start an autobox with debug mode:
 ```javascript
 $("#autobox-filter").msautobox({debug: true});
 ```
-**to start a calendar with some event callback:
+**to start an autobox with some initial data:
 ```javascript
 $("#autobox-filter").msautobox({
     debug: true,
