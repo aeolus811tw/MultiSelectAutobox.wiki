@@ -46,6 +46,9 @@ Welcome to the MultiSelectAutobox wiki!
 ##search(term)
 > looks for available result given the current selected array, will return an array of matched entries. if nothing is found an empty array will be returned.
 
+##reset()
+> removes all current selected items while keeping all the data
+
 #Events:
 
 
